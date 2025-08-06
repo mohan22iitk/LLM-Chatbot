@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# IDE configs
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+
+# Model files 
+*.pkl

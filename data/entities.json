@@ -1,0 +1,66 @@
+{
+  "HUMAN": {
+    "patterns": [
+      "^My name is ([A-Z][a-z]+)$",
+      "^I am ([A-Z][a-z]+)$",
+      "^I'm ([A-Z][a-z]+)$",
+      "^Im ([A-Z][a-z]+)$",
+      "^This is ([A-Z][a-z]+)$",
+      "^You can call me ([A-Z][a-z]+)$",
+      "^People call me ([A-Z][a-z]+)$",
+      "^Just call me ([A-Z][a-z]+)$"
+    ],
+    "responses": [
+      "Nice to meet you, {name}!",
+      "Got it, {name}.",
+      "Hello {name}, how can I assist you?",
+      "Hi {name}! I'm here to help.",
+      "{name}, that's a lovely name!",
+      "Great to meet you, {name}.",
+      "Alright {name}, what would you like to do?"
+    ]
+  },
+
+  "AGE": {
+    "patterns": [
+      "I am (\\d{1,2}) years old",
+      "I'm (\\d{1,2}) years old",
+      "My age is (\\d{1,2}) years",
+      "My age is (\\d{1,2})",
+      "Im (\\d{1,2}) years old",
+      "I'm aged (\\d{1,2})",
+      "Age (\\d{1,2}) years",
+      "I turned (\\d{1,2}) this year",
+      "Currently (\\d{1,2}) years old"
+    ],
+    "responses": [
+      "You're {age}? Great!",
+      "{age} is a wonderful age!",
+      "Noted. You're {age} years old.",
+      "Awesome! {age} sounds like a great time in life.",
+      "Thanks for sharing, {age} it is.",
+      "Alright, noted your age as {age}.",
+      "You're {age}? Perfect!"
+    ]
+  },
+  "CITY": {
+    "patterns": [
+      "I live in ([a-zA-Z ]+)",
+      "I'm from ([a-zA-Z ]+)",
+      "My city is ([a-zA-Z ]+)",
+      "Currently staying in ([a-zA-Z ]+)",
+      "Based in ([a-zA-Z ]+)",
+      "Residing in ([a-zA-Z ]+)",
+      "I come from ([a-zA-Z ]+)"
+    ],
+    "responses": [
+      "{city} is a beautiful place!",
+      "Ah, {city}! I've heard great things.",
+      "You're from {city}? Nice!",
+      "Noted, you're in {city}.",
+      "{city}? That’s awesome!",
+      "Great! You're based in {city}.",
+      "Living in {city} sounds cool!"
+    ]
+  }
+}
