@@ -43,7 +43,7 @@ Output ➜ Response + Update Chat History + Profile
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -116,7 +116,7 @@ python-dotenv
 ---
 
 
-## 💡 Notes
+## Notes
 
 - The model training is handled by `main.py` and saves all required files locally.
 - You can use any LLM through Ollama or even connect OpenAI with API key config.
